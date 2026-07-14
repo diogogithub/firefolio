@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Firefolio — a calm, browser-first portfolio control room for your XTB and IBKR portfolio.">
+  <title>Firefolio — portfolio control room</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body class="theme-light">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">🔥</span>
+        <div>
+          <span class="brand-eyebrow">Portfolio control room</span>
+          <span class="brand-name">Firefolio</span>
+        </div>
+      </div>
+      <nav class="mainnav" aria-label="Primary">
+        <button class="nav-link active" data-nav="dashboard" aria-current="page">Dashboard</button>
+        <button class="nav-link" data-nav="review">Review</button>
+        <button class="nav-link" data-nav="holdings">Holdings</button>
+        <button class="nav-link" data-nav="allocation">Allocation</button>
+        <button class="nav-link" data-nav="analytics">Analytics</button>
+        <button class="nav-link" data-nav="benchmarks">Benchmarks</button>
+        <button class="nav-link" data-nav="doctor">Doctor</button>
+        <button class="nav-link" data-nav="data">Settings &amp; data</button>
+      </nav>
+      <button class="icon-btn theme-toggle" id="theme-toggle" title="Toggle light / dark" aria-label="Toggle light or dark theme">🌙</button>
+    </div>
+  </header>
+
+  <main id="main" class="main">
+    <section class="page active" id="page-dashboard"></section>
+    <section class="page" id="page-review"></section>
+    <section class="page" id="page-holdings"></section>
+    <section class="page" id="page-allocation"></section>
+    <section class="page" id="page-analytics"></section>
+    <section class="page" id="page-benchmarks"></section>
+    <section class="page" id="page-doctor"></section>
+    <section class="page" id="page-data"></section>
+  </main>
+
+  <footer class="footer">
+    <p>Firefolio runs entirely in your browser. Your portfolio data is stored locally (IndexedDB); only public market symbols and currency pairs are sent to the bundled PHP finance API. Figures are estimates for review, not tax or investment advice. <a href="https://github.com/diogogithub/firefolio" rel="noopener">Source code</a>.</p>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal" class="modal-root" aria-hidden="true"></div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

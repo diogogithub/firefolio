@@ -1,0 +1,19 @@
+{
+  "title": "Firefolio",
+  "kind": "Portfolio analytics · XTB",
+  "icon": "↗",
+  "description": "Browser-first portfolio analytics with XTB imports, local storage, price and FX integration, allocation analysis, benchmarks, recommendations and FIRE exports.",
+  "privacy": "Portfolio records remain in IndexedDB. Only public market symbols and currency pairs are sent to the bundled PHP finance API.",
+  "status": "Maintained",
+  "license": "AGPL-3.0-only",
+  "source": "https://github.com/diogogithub/firefolio",
+  "tags": [
+    "Portfolio",
+    "XTB",
+    "Analytics",
+    "Allocation",
+    "Benchmarks",
+    "FIRE"
+  ],
+  "order": 30
+}

@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+firefolio-backup-*.json
+
+# Local finance cache
+data/finance-cache/*.json
+data/finance-cache/*.tmp

@@ -1,0 +1,170 @@
+{
+  "firefolio_backup": true,
+  "version": 3,
+  "exported_at": "2026-07-14T00:00:00.000Z",
+  "transactions": [
+    {
+      "import_hash": "demo-deposit-1",
+      "broker": "Demo",
+      "account": "Main",
+      "source_file": "synthetic-demo",
+      "external_id": "D1",
+      "date": "2025-01-02",
+      "action": "DEPOSIT",
+      "transfer_kind": "",
+      "ticker": "",
+      "name": "",
+      "asset_class": "",
+      "currency": "EUR",
+      "quantity": 0,
+      "price": 0,
+      "gross_amount": 10000,
+      "fees": 0,
+      "taxes": 0,
+      "cash_delta": 10000,
+      "notes": "Synthetic initial deposit",
+      "imported_at": "2026-07-14T00:00:00.000Z"
+    },
+    {
+      "import_hash": "demo-buy-vwce",
+      "broker": "Demo",
+      "account": "Main",
+      "source_file": "synthetic-demo",
+      "external_id": "B1",
+      "date": "2025-01-03",
+      "action": "BUY",
+      "transfer_kind": "",
+      "ticker": "VWCE.DE",
+      "name": "Global equity ETF",
+      "asset_class": "Core global equity ETF",
+      "currency": "EUR",
+      "quantity": 40,
+      "price": 100,
+      "gross_amount": 4000,
+      "fees": 0,
+      "taxes": 0,
+      "cash_delta": -4000,
+      "notes": "Synthetic purchase",
+      "imported_at": "2026-07-14T00:00:00.000Z"
+    },
+    {
+      "import_hash": "demo-buy-avws",
+      "broker": "Demo",
+      "account": "Main",
+      "source_file": "synthetic-demo",
+      "external_id": "B2",
+      "date": "2025-02-10",
+      "action": "BUY",
+      "transfer_kind": "",
+      "ticker": "AVWS.DE",
+      "name": "Global small-cap value ETF",
+      "asset_class": "Factor equity ETF — small cap value",
+      "currency": "EUR",
+      "quantity": 20,
+      "price": 50,
+      "gross_amount": 1000,
+      "fees": 0,
+      "taxes": 0,
+      "cash_delta": -1000,
+      "notes": "Synthetic purchase",
+      "imported_at": "2026-07-14T00:00:00.000Z"
+    },
+    {
+      "import_hash": "demo-dividend",
+      "broker": "Demo",
+      "account": "Main",
+      "source_file": "synthetic-demo",
+      "external_id": "I1",
+      "date": "2025-06-01",
+      "action": "DIVIDEND",
+      "transfer_kind": "",
+      "ticker": "VWCE.DE",
+      "name": "Synthetic distribution",
+      "asset_class": "",
+      "currency": "EUR",
+      "quantity": 0,
+      "price": 0,
+      "gross_amount": 35,
+      "fees": 0,
+      "taxes": 5,
+      "cash_delta": 30,
+      "notes": "Synthetic income",
+      "imported_at": "2026-07-14T00:00:00.000Z"
+    }
+  ],
+  "prices": [
+    {
+      "key": "VWCE.DE|EUR",
+      "ticker": "VWCE.DE",
+      "currency": "EUR",
+      "price": 112.5,
+      "as_of": "2026-07-14",
+      "source": "synthetic-demo"
+    },
+    {
+      "key": "AVWS.DE|EUR",
+      "ticker": "AVWS.DE",
+      "currency": "EUR",
+      "price": 54.0,
+      "as_of": "2026-07-14",
+      "source": "synthetic-demo"
+    }
+  ],
+  "aliases": [
+    {
+      "ticker": "VWCE.DE",
+      "price_symbol": "VWCE.DE",
+      "price_currency": "EUR",
+      "price_scale": 1,
+      "asset_class": "Core global equity ETF",
+      "role": "core",
+      "theme": "Global equity",
+      "region": "Global",
+      "target_weight": 0.7,
+      "source": "synthetic-demo"
+    },
+    {
+      "ticker": "AVWS.DE",
+      "price_symbol": "AVWS.DE",
+      "price_currency": "EUR",
+      "price_scale": 1,
+      "asset_class": "Factor equity ETF — small cap value",
+      "role": "satellite",
+      "theme": "Small cap value",
+      "region": "Global",
+      "target_weight": 0.15,
+      "source": "synthetic-demo"
+    }
+  ],
+  "fx_rates": [],
+  "settings": [
+    {
+      "key": "base_currency",
+      "value": "EUR"
+    },
+    {
+      "key": "annual_spending",
+      "value": "18000"
+    },
+    {
+      "key": "safe_withdrawal_rate",
+      "value": "0.04"
+    },
+    {
+      "key": "monthly_contribution",
+      "value": "600"
+    },
+    {
+      "key": "expected_real_return",
+      "value": "0.05"
+    },
+    {
+      "key": "show_closed_positions",
+      "value": "false"
+    },
+    {
+      "key": "finance_api_url",
+      "value": "./api/finance.php"
+    }
+  ]
+}
